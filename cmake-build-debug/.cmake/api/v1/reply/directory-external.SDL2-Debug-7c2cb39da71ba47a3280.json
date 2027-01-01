@@ -1,0 +1,202 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"external/SDL2/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 2132,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 2150,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 2155,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 2170,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"external/SDL2/SDL2d.lib"
+			],
+			"targetId" : "SDL2-static::@877f89a545ab075296ae",
+			"targetIndex" : 2,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"external/SDL2/SDL2maind.lib"
+			],
+			"targetId" : "SDL2main::@877f89a545ab075296ae",
+			"targetIndex" : 3,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "cmake",
+			"exportName" : "SDL2Targets",
+			"exportTargets" : 
+			[
+				{
+					"id" : "SDL2-static::@877f89a545ab075296ae",
+					"index" : 2
+				},
+				{
+					"id" : "SDL2main::@877f89a545ab075296ae",
+					"index" : 3
+				}
+			],
+			"paths" : 
+			[
+				"external/SDL2/CMakeFiles/Export/272ceadb8458515b2ae4b5630a6029cc/SDL2Targets.cmake"
+			],
+			"type" : "export"
+		},
+		{
+			"backtrace" : 3,
+			"component" : "Devel",
+			"destination" : "cmake",
+			"paths" : 
+			[
+				"external/SDL2/SDL2Config.cmake",
+				"cmake-build-debug/SDL2ConfigVersion.cmake"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 4,
+			"component" : "Unspecified",
+			"destination" : "include/SDL2",
+			"paths" : 
+			[
+				"external/SDL2/include/SDL.h",
+				"external/SDL2/include/SDL_assert.h",
+				"external/SDL2/include/SDL_atomic.h",
+				"external/SDL2/include/SDL_audio.h",
+				"external/SDL2/include/SDL_bits.h",
+				"external/SDL2/include/SDL_blendmode.h",
+				"external/SDL2/include/SDL_clipboard.h",
+				"external/SDL2/include/SDL_config_android.h",
+				"external/SDL2/include/SDL_config_iphoneos.h",
+				"external/SDL2/include/SDL_config_macosx.h",
+				"external/SDL2/include/SDL_config_minimal.h",
+				"external/SDL2/include/SDL_config_os2.h",
+				"external/SDL2/include/SDL_config_pandora.h",
+				"external/SDL2/include/SDL_config_psp.h",
+				"external/SDL2/include/SDL_config_windows.h",
+				"external/SDL2/include/SDL_config_winrt.h",
+				"external/SDL2/include/SDL_config_wiz.h",
+				"external/SDL2/include/SDL_copying.h",
+				"external/SDL2/include/SDL_cpuinfo.h",
+				"external/SDL2/include/SDL_egl.h",
+				"external/SDL2/include/SDL_endian.h",
+				"external/SDL2/include/SDL_error.h",
+				"external/SDL2/include/SDL_events.h",
+				"external/SDL2/include/SDL_filesystem.h",
+				"external/SDL2/include/SDL_gamecontroller.h",
+				"external/SDL2/include/SDL_gesture.h",
+				"external/SDL2/include/SDL_haptic.h",
+				"external/SDL2/include/SDL_hints.h",
+				"external/SDL2/include/SDL_joystick.h",
+				"external/SDL2/include/SDL_keyboard.h",
+				"external/SDL2/include/SDL_keycode.h",
+				"external/SDL2/include/SDL_loadso.h",
+				"external/SDL2/include/SDL_log.h",
+				"external/SDL2/include/SDL_main.h",
+				"external/SDL2/include/SDL_messagebox.h",
+				"external/SDL2/include/SDL_metal.h",
+				"external/SDL2/include/SDL_mouse.h",
+				"external/SDL2/include/SDL_mutex.h",
+				"external/SDL2/include/SDL_name.h",
+				"external/SDL2/include/SDL_opengl.h",
+				"external/SDL2/include/SDL_opengl_glext.h",
+				"external/SDL2/include/SDL_opengles.h",
+				"external/SDL2/include/SDL_opengles2.h",
+				"external/SDL2/include/SDL_opengles2_gl2.h",
+				"external/SDL2/include/SDL_opengles2_gl2ext.h",
+				"external/SDL2/include/SDL_opengles2_gl2platform.h",
+				"external/SDL2/include/SDL_opengles2_khrplatform.h",
+				"external/SDL2/include/SDL_pixels.h",
+				"external/SDL2/include/SDL_platform.h",
+				"external/SDL2/include/SDL_power.h",
+				"external/SDL2/include/SDL_quit.h",
+				"external/SDL2/include/SDL_rect.h",
+				"external/SDL2/include/SDL_render.h",
+				"external/SDL2/include/SDL_revision.h",
+				"external/SDL2/include/SDL_rwops.h",
+				"external/SDL2/include/SDL_scancode.h",
+				"external/SDL2/include/SDL_sensor.h",
+				"external/SDL2/include/SDL_shape.h",
+				"external/SDL2/include/SDL_stdinc.h",
+				"external/SDL2/include/SDL_surface.h",
+				"external/SDL2/include/SDL_system.h",
+				"external/SDL2/include/SDL_syswm.h",
+				"external/SDL2/include/SDL_test.h",
+				"external/SDL2/include/SDL_test_assert.h",
+				"external/SDL2/include/SDL_test_common.h",
+				"external/SDL2/include/SDL_test_compare.h",
+				"external/SDL2/include/SDL_test_crc32.h",
+				"external/SDL2/include/SDL_test_font.h",
+				"external/SDL2/include/SDL_test_fuzzer.h",
+				"external/SDL2/include/SDL_test_harness.h",
+				"external/SDL2/include/SDL_test_images.h",
+				"external/SDL2/include/SDL_test_log.h",
+				"external/SDL2/include/SDL_test_md5.h",
+				"external/SDL2/include/SDL_test_memory.h",
+				"external/SDL2/include/SDL_test_random.h",
+				"external/SDL2/include/SDL_thread.h",
+				"external/SDL2/include/SDL_timer.h",
+				"external/SDL2/include/SDL_touch.h",
+				"external/SDL2/include/SDL_types.h",
+				"external/SDL2/include/SDL_version.h",
+				"external/SDL2/include/SDL_video.h",
+				"external/SDL2/include/SDL_vulkan.h",
+				"external/SDL2/include/begin_code.h",
+				"external/SDL2/include/close_code.h",
+				"cmake-build-debug/external/SDL2/include/SDL_config.h"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "external/SDL2",
+		"source" : "external/SDL2"
+	}
+}

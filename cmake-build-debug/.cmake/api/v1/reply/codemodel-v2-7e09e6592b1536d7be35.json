@@ -1,0 +1,261 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						4
+					]
+				},
+				{
+					"build" : "external/SDL2",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-external.SDL2-Debug-7c2cb39da71ba47a3280.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "2.8.11"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "external/SDL2",
+					"targetIndexes" : 
+					[
+						2,
+						3,
+						7
+					]
+				},
+				{
+					"build" : "DoConfig",
+					"childIndexes" : 
+					[
+						3,
+						4
+					],
+					"jsonFile" : "directory-DoConfig-Debug-ccf655a8505266d04ac7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "DoConfig",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "DoConfig/glad",
+					"jsonFile" : "directory-DoConfig.glad-Debug-5ef46f84ffa1b8b9994d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 3,
+					"source" : "external/glad",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "DoConfig/glfw",
+					"childIndexes" : 
+					[
+						5
+					],
+					"jsonFile" : "directory-DoConfig.glfw-Debug-d7d053773f3b35099f22.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.0"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 4,
+					"source" : "external/glfw"
+				},
+				{
+					"build" : "DoConfig/glfw/src",
+					"jsonFile" : "directory-DoConfig.glfw.src-Debug-9a6f7d346f4407834c00.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.0"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 4,
+					"source" : "external/glfw/src",
+					"targetIndexes" : 
+					[
+						6
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CSE2",
+					"targetIndexes" : 
+					[
+						0,
+						4
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "SDL2",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						2,
+						3,
+						7
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						3,
+						4
+					],
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "DoConfig",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "glad",
+					"parentIndex" : 2,
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						4,
+						5
+					],
+					"name" : "GLFW",
+					"parentIndex" : 2,
+					"targetIndexes" : 
+					[
+						6
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "CSE2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-CSE2-Debug-55ca9c47d4843b71b9df.json",
+					"name" : "CSE2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "DoConfig::@5f91b8aaad61e2ccdf73",
+					"jsonFile" : "target-DoConfig-Debug-2568cc46c578f05ce872.json",
+					"name" : "DoConfig",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "SDL2-static::@877f89a545ab075296ae",
+					"jsonFile" : "target-SDL2-static-Debug-acce11c9b0a9cd1caee6.json",
+					"name" : "SDL2-static",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "SDL2main::@877f89a545ab075296ae",
+					"jsonFile" : "target-SDL2main-Debug-09f80fb36db4574d7c4c.json",
+					"name" : "SDL2main",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bin2h::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bin2h-Debug-3ea4384a69862d3be6b2.json",
+					"name" : "bin2h",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "glad::@1e7a15f1a9d0161350fd",
+					"jsonFile" : "target-glad-Debug-acc7917a91880fb0e80c.json",
+					"name" : "glad",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "glfw::@ea4eab53abac4d05ca44",
+					"jsonFile" : "target-glfw-Debug-992e9635f36e04841210.json",
+					"name" : "glfw",
+					"projectIndex" : 4
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "uninstall::@877f89a545ab075296ae",
+					"jsonFile" : "target-uninstall-Debug-413dd4395ec7de541493.json",
+					"name" : "uninstall",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/jakev/CLionProjects/CSE2_3dvfx/cmake-build-debug",
+		"source" : "C:/Users/jakev/CLionProjects/CSE2_3dvfx"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

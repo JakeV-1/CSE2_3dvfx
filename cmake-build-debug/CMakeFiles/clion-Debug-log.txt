@@ -1,0 +1,167 @@
+"C:\Users\jakev\AppData\Local\Programs\CLion 2\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=C:/Users/jakev/AppData/Local/Programs/CLion 2/bin/ninja/win/x64/ninja.exe" -G Ninja -S C:\Users\jakev\CLionProjects\CSE2_3dvfx -B C:\Users\jakev\CLionProjects\CSE2_3dvfx\cmake-build-debug
+CMake Warning at CMakeLists.txt:569 (find_package):
+  By not providing "FindSDL2.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "SDL2", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "SDL2" with any of
+  the following names:
+
+    SDL2Config.cmake
+    sdl2-config.cmake
+
+  Add the installation prefix of "SDL2" to CMAKE_PREFIX_PATH or set
+  "SDL2_DIR" to a directory containing one of the above files.  If "SDL2"
+  provides a separate development package or SDK, be sure it has been
+  installed.
+
+
+-- Using local SDL2
+CMake Deprecation Warning at external/SDL2/CMakeLists.txt:5 (cmake_minimum_required):
+  Compatibility with CMake < 3.5 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value or use a ...<max> suffix to tell
+  CMake that the project does not need compatibility with older versions.
+
+
+-- Could NOT find PkgConfig (missing: PKG_CONFIG_EXECUTABLE) 
+-- 
+-- SDL2 was configured with the following options:
+-- 
+-- Platform: Windows-10.0.19045
+-- 64-bit:   TRUE
+-- Compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.40.33807/bin/Hostx86/x64/cl.exe
+-- 
+-- Subsystems:
+--   Atomic:	ON
+--   Audio:	ON
+--   Video:	ON
+--   Render:	ON
+--   Events:	ON
+--   Joystick:	ON
+--   Haptic:	ON
+--   Power:	ON
+--   Threads:	ON
+--   Timers:	ON
+--   File:	ON
+--   Loadso:	ON
+--   CPUinfo:	ON
+--   Filesystem:	ON
+--   Dlopen:	ON
+--   Sensor:	ON
+-- 
+-- Options:
+--   3DNOW                  (Wanted: ON): OFF
+--   ALSA                   (Wanted: OFF): OFF
+--   ALSA_SHARED            (Wanted: OFF): OFF
+--   ALTIVEC                (Wanted: ON): OFF
+--   ARMNEON                (Wanted: ON): OFF
+--   ARMSIMD                (Wanted: ON): OFF
+--   ARTS                   (Wanted: OFF): OFF
+--   ARTS_SHARED            (Wanted: OFF): OFF
+--   ASSEMBLY               (Wanted: ON): OFF
+--   ASSERTIONS             (Wanted: auto): auto
+--   BACKGROUNDING_SIGNAL   (Wanted: OFF): OFF
+--   CLOCK_GETTIME          (Wanted: OFF): OFF
+--   DIRECTFB_SHARED        (Wanted: OFF): OFF
+--   DIRECTX                (Wanted: ON): ON
+--   DISKAUDIO              (Wanted: ON): ON
+--   DUMMYAUDIO             (Wanted: ON): ON
+--   ESD                    (Wanted: OFF): OFF
+--   ESD_SHARED             (Wanted: OFF): OFF
+--   FOREGROUNDING_SIGNAL   (Wanted: OFF): OFF
+--   FUSIONSOUND            (Wanted: OFF): OFF
+--   FUSIONSOUND_SHARED     (Wanted: OFF): OFF
+--   GCC_ATOMICS            (Wanted: OFF): OFF
+--   HIDAPI                 (Wanted: ON): ON
+--   INPUT_TSLIB            (Wanted: OFF): OFF
+--   JACK                   (Wanted: OFF): OFF
+--   JACK_SHARED            (Wanted: OFF): OFF
+--   KMSDRM_SHARED          (Wanted: OFF): OFF
+--   LIBC                   (Wanted: ON): ON
+--   LIBSAMPLERATE          (Wanted: OFF): OFF
+--   LIBSAMPLERATE_SHARED   (Wanted: OFF): OFF
+--   MMX                    (Wanted: ON): OFF
+--   NAS                    (Wanted: OFF): OFF
+--   NAS_SHARED             (Wanted: OFF): OFF
+--   OSS                    (Wanted: OFF): OFF
+--   PTHREADS               (Wanted: OFF): OFF
+--   PTHREADS_SEM           (Wanted: OFF): OFF
+--   PULSEAUDIO             (Wanted: OFF): OFF
+--   PULSEAUDIO_SHARED      (Wanted: OFF): OFF
+--   RENDER_D3D             (Wanted: ON): ON
+--   RENDER_METAL           (Wanted: OFF): OFF
+--   RPATH                  (Wanted: OFF): OFF
+--   SDL_DLOPEN             (Wanted: ON): OFF
+--   SDL_STATIC_PIC         (Wanted: OFF): OFF
+--   SDL_TEST               (Wanted: OFF): OFF
+--   SNDIO                  (Wanted: OFF): OFF
+--   SSE                    (Wanted: ON): ON
+--   SSE2                   (Wanted: ON): ON
+--   SSE3                   (Wanted: ON): ON
+--   SSEMATH                (Wanted: ON): OFF
+--   VIDEO_COCOA            (Wanted: OFF): OFF
+--   VIDEO_DIRECTFB         (Wanted: OFF): OFF
+--   VIDEO_DUMMY            (Wanted: ON): ON
+--   VIDEO_KMSDRM           (Wanted: OFF): OFF
+--   VIDEO_METAL            (Wanted: OFF): OFF
+--   VIDEO_OFFSCREEN        (Wanted: OFF): OFF
+--   VIDEO_OPENGL           (Wanted: ON): ON
+--   VIDEO_OPENGLES         (Wanted: ON): ON
+--   VIDEO_RPI              (Wanted: OFF): OFF
+--   VIDEO_VIVANTE          (Wanted: OFF): OFF
+--   VIDEO_VULKAN           (Wanted: ON): ON
+--   VIDEO_WAYLAND          (Wanted: OFF): OFF
+--   VIDEO_WAYLAND_QT_TOUCH (Wanted: OFF): OFF
+--   VIDEO_X11              (Wanted: OFF): OFF
+--   VIDEO_X11_XCURSOR      (Wanted: OFF): OFF
+--   VIDEO_X11_XINERAMA     (Wanted: OFF): OFF
+--   VIDEO_X11_XINPUT       (Wanted: OFF): OFF
+--   VIDEO_X11_XRANDR       (Wanted: OFF): OFF
+--   VIDEO_X11_XSCRNSAVER   (Wanted: OFF): OFF
+--   VIDEO_X11_XSHAPE       (Wanted: OFF): OFF
+--   VIDEO_X11_XVM          (Wanted: OFF): OFF
+--   WASAPI                 (Wanted: ON): OFF
+--   WAYLAND_SHARED         (Wanted: OFF): OFF
+--   X11_SHARED             (Wanted: OFF): OFF
+-- 
+--  CFLAGS:        /DWIN32 /D_WINDOWS /W3  "-IC:/Users/jakev/CLionProjects/CSE2_3dvfx/external/SDL2/src/hidapi/hidapi"
+--  EXTRA_CFLAGS:  
+--  EXTRA_LDFLAGS: 
+--  EXTRA_LIBS:    user32;gdi32;winmm;imm32;ole32;oleaut32;version;uuid;advapi32;setupapi;shell32;dinput8
+-- 
+--  Build Shared Library: OFF
+--  Build Static Library: ON
+--  Build Static Library with Position Independent Code: OFF
+-- 
+CMake Warning at DoConfig/CMakeLists.txt:103 (find_package):
+  By not providing "Findglfw3.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "glfw3", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "glfw3" with any of
+  the following names:
+
+    glfw3Config.cmake
+    glfw3-config.cmake
+
+  Add the installation prefix of "glfw3" to CMAKE_PREFIX_PATH or set
+  "glfw3_DIR" to a directory containing one of the above files.  If "glfw3"
+  provides a separate development package or SDK, be sure it has been
+  installed.
+
+
+-- Using local GLFW3
+CMake Deprecation Warning at external/glfw/CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.5 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value or use a ...<max> suffix to tell
+  CMake that the project does not need compatibility with older versions.
+
+
+-- Using Win32 for window creation
+-- Configuring done (0.8s)
+-- Generating done (0.2s)
+-- Build files have been written to: C:/Users/jakev/CLionProjects/CSE2_3dvfx/cmake-build-debug
